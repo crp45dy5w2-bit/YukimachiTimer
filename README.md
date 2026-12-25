@@ -67,3 +67,7 @@ xcodebuild -project YukimachiTimer.xcodeproj -scheme YukimachiTimer -configurati
 ## ライセンス
 
 [MIT License](LICENSE)
+
+---
+
+<p align="center"><sub>POWERED BY CLAUDE CODE</sub></p>
